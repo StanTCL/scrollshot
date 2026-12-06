@@ -1,0 +1,9 @@
+<!doctype html><html style="height:100%"><head><meta charset="utf-8"><title>App layout</title><style>
+  body{margin:0;height:100%;overflow:hidden;display:flex;flex-direction:column}
+  header{height:80px;background:#222;flex:none} .row{flex:1;display:flex;min-height:0}
+  nav{width:200px;background:#999} main{flex:1;overflow:auto} .band{height:400px}
+</style></head><body><header></header><div class="row"><nav></nav><main id="main"></main></div>
+<script>
+const colors=['#ff0000','#00ff00','#0000ff','#ffff00','#800000','#008000','#000080','#808000','#800080','#008080'];
+colors.forEach(c=>{const d=document.createElement('div');d.className='band';d.style.background=c;main.append(d)});
+</script></body></html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ScrollShot</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="20" height="20">
+    <h1>ScrollShot</h1>
+  </header>
+  <button id="full" class="primary">
+    <span class="label">Capture entire page</span>
+    <kbd id="full-key"></kbd>
+  </button>
+  <button id="visible">
+    <span class="label">Capture visible area</span>
+    <kbd id="visible-key"></kbd>
+  </button>
+  <div id="progress" hidden><div id="bar"></div></div>
+  <p id="status" role="status"></p>
+  <p class="hint">Keep this tab in front while capturing. <a href="#" id="shortcuts">Change shortcuts</a></p>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
